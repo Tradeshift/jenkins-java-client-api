@@ -1,4 +1,4 @@
-timestamper:1.31
+timestamper:1.32
 credentials:1.28
 junit:1.63
 token-macro:1.12.1
